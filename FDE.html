@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>制造业 FDE 能力评测</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/bank.js"></script>
+  <script defer src="assets/scoring.js"></script>
+  <script defer src="assets/app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="mark" aria-hidden="true">F</span><div><strong>FDE 能力评测</strong><small>制造业人才发展</small></div></div>
+      <nav aria-label="应用导航">
+        <button class="nav" data-view="home"><span aria-hidden="true">▦</span>评测概览</button>
+        <button class="nav" data-view="work"><span aria-hidden="true">□</span>作答与评阅</button>
+        <button class="nav" data-view="report"><span aria-hidden="true">▥</span>能力报告</button>
+        <button class="nav" data-view="history"><span aria-hidden="true">◷</span>历史与复测</button>
+      </nav>
+      <div class="sidebar-foot"><span></span>离线工作区</div>
+    </aside>
+    <main>
+      <div class="topbar"><span id="breadcrumb">评测概览</span><span id="save-state"><i></i> 本地保存</span></div>
+      <div id="content" class="content"></div>
+    </main>
+  </div>
+  <input id="import-file" type="file" accept=".json,application/json" hidden>
+  <div id="notice" class="toast" role="status" hidden></div>
+</body>
+</html>
